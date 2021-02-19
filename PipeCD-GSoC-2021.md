@@ -206,4 +206,4 @@ Currently, PipeCD is able to deploy to various kinds of Providers like Kubernete
 
 # Need help?
 
-For all questions like the application process, your pull request,... join in [CNCF slack]([https://slack.cncf.io](https://slack.cncf.io/)) workspace and head over to [#pipecd]([https://app.slack.com/client/T08PSQ7BQ/C01B27F9T0X](https://app.slack.com/client/T08PSQ7BQ/C01B27F9T0X)) channel.
+For all questions like the application process, your pull request,... join in [CNCF slack](https://slack.cncf.io/) workspace and head over to [#pipecd](https://app.slack.com/client/T08PSQ7BQ/C01B27F9T0X) channel.
