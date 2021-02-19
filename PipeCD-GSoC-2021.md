@@ -200,7 +200,7 @@ Currently, PipeCD is able to deploy to various kinds of Providers like Kubernete
 # Team
 
 - [nghialv]([https://github.com/nghialv](https://github.com/nghialv))
-- [khanhtc1202]([https://github.com/khanhtc1202](https://github.com/khanhtc1202))
+- @khanhtc1202
 - [nakabonne]([https://github.com/nakabonne](https://github.com/nakabonne))
 - [cakecatz]([https://github.com/cakecatz](https://github.com/cakecatz))
 
