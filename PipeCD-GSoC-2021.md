@@ -38,7 +38,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Mentors
 
-- @nghialv
+- [@nghialv](https://github.com/nghialv)
 
 # Application live state for Lambda
 
@@ -60,8 +60,8 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Mentors
 
-- @khanhtc1202
-- @nghialv
+- [@khanhtc1202](https://github.com/khanhtc1202)
+- [@nghialv](https://github.com/nghialv)
 
 # Application live state for Terraform
 
@@ -83,7 +83,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Mentors
 
-- @nghialv
+- [@nghialv](https://github.com/nghialv)
 
 # Drift detector for CloudRun
 
@@ -105,7 +105,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Mentors
 
-- @nghialv
+- [@nghialv](https://github.com/nghialv)
 
 # Drift detector for Lambda
 
@@ -127,8 +127,8 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Mentors
 
-- @khanhtc1202
-- @nghialv
+- [@khanhtc1202](https://github.com/khanhtc1202)
+- [@nghialv](https://github.com/nghialv)
 
 # Drift detector for Terraform
 
@@ -150,7 +150,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Mentors
 
-- @nghialv
+- [@nghialv](https://github.com/nghialv)
 
 
 # Adding a CUSTOM_BIN stage
@@ -173,7 +173,7 @@ PipeCD does deploy a new version of Application by executing the defined [Stages
 
 ### Mentors
 
-- @nghialv
+- [@nghialv](https://github.com/nghialv)
 
 # Support deployment for AWS Cloud Formation
 
@@ -195,14 +195,14 @@ Currently, PipeCD is able to deploy to various kinds of Providers like Kubernete
 
 ### Mentors
 
-- @nghialv
+- [@nghialv](https://github.com/nghialv)
 
 # Team
 
-- [nghialv]([https://github.com/nghialv](https://github.com/nghialv))
-- [khanhtc1202](https://github.com/khanhtc1202)
-- [nakabonne]([https://github.com/nakabonne](https://github.com/nakabonne))
-- [cakecatz]([https://github.com/cakecatz](https://github.com/cakecatz))
+- [@nghialv](https://github.com/nghialv)
+- [@khanhtc1202](https://github.com/khanhtc1202)
+- [@nakabonne](https://github.com/nakabonne)
+- [@cakecatz](https://github.com/cakecatz)
 
 # Need help?
 
