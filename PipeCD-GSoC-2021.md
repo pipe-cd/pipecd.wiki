@@ -30,11 +30,11 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Required Experience
 
-- Go
+- Golang
 
 ### Preferred Experience
 
-- Experience developing using CloudRun
+- CloudRun
 
 ### Mentors
 
@@ -56,7 +56,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Preferred Experience
 
-- Experience developing using Lambda
+- Lambda
 
 ### Mentors
 
@@ -79,7 +79,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Preferred Experience
 
-- Experience developing using Terraform
+- Terraform
 
 ### Mentors
 
@@ -101,7 +101,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Preferred Experience
 
-- Experience developing using CloudRun
+- CloudRun
 
 ### Mentors
 
@@ -123,7 +123,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Preferred Experience
 
-- Experience developing using Lambda
+- Lambda
 
 ### Mentors
 
@@ -146,7 +146,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Preferred Experience
 
-- Experience developing using Terraform
+- Terraform
 
 ### Mentors
 
