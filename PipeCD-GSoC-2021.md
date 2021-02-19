@@ -52,7 +52,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Required Experience
 
-- Experience developing using Go
+- Golang
 
 ### Preferred Experience
 
@@ -75,7 +75,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Required Experience
 
-- Experience developing using Go
+- Golang
 
 ### Preferred Experience
 
@@ -97,7 +97,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Required Experience
 
-- Experience developing using Go
+- Golang
 
 ### Preferred Experience
 
@@ -119,7 +119,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Required Experience
 
-- Experience developing using Go
+- Golang
 
 ### Preferred Experience
 
@@ -142,7 +142,7 @@ Currently, it's available for only Kubernetes. We need new support that works ju
 
 ### Required Experience
 
-- Experience developing using Go
+- Golang
 
 ### Preferred Experience
 
